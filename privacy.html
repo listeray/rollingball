@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#72bfe4">
+  <meta name="description" content="Privacy Policy for RollerBall, including advertising, purchases, local game data, and user choices.">
+  <title>RollerBall Privacy Policy | 隐私政策</title>
+  <style>
+    :root {
+      --sky-top: #64b6df;
+      --sky-bottom: #dff4e5;
+      --paper: #fffdf3;
+      --paper-edge: #eadfbf;
+      --ink: #263a3b;
+      --muted: #627778;
+      --green: #2f745c;
+      --green-dark: #205643;
+      --gold: #d4922f;
+      --line: #dfe8dc;
+      --shadow: 0 22px 60px rgba(35, 73, 79, .18);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 8%, rgba(255, 255, 255, .82) 0 3rem, transparent 3.1rem),
+        radial-gradient(circle at 85% 13%, rgba(255, 255, 255, .62) 0 4.5rem, transparent 4.6rem),
+        linear-gradient(180deg, var(--sky-top) 0, #a7d9e6 29rem, var(--sky-bottom) 48rem, #f0f2d9 100%);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.72;
+    }
+
+    a {
+      color: var(--green-dark);
+      text-decoration-thickness: .09em;
+      text-underline-offset: .18em;
+    }
+
+    a:hover { color: #b66f1f; }
+
+    a:focus-visible {
+      outline: 3px solid rgba(212, 146, 47, .55);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 20;
+      top: .75rem;
+      left: .75rem;
+      padding: .65rem 1rem;
+      color: white;
+      background: var(--green-dark);
+      border-radius: 999px;
+      transform: translateY(-160%);
+    }
+
+    .skip-link:focus { transform: translateY(0); }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 4.5rem 1.25rem 5.75rem;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: -5%;
+      right: -5%;
+      bottom: -3.5rem;
+      height: 7rem;
+      background: #8fc98c;
+      border-radius: 50% 50% 0 0;
+      box-shadow: 0 -1.25rem 0 rgba(238, 244, 198, .5);
+    }
+
+    .ball {
+      display: grid;
+      width: 4.75rem;
+      height: 4.75rem;
+      margin: 0 auto 1.1rem;
+      place-items: center;
+      color: #fff7d4;
+      font-size: 2rem;
+      font-weight: 900;
+      background:
+        radial-gradient(circle at 32% 27%, rgba(255,255,255,.9) 0 .35rem, transparent .42rem),
+        linear-gradient(145deg, #ffc64f, #e37d35 72%);
+      border: .28rem solid rgba(255,255,255,.82);
+      border-radius: 50%;
+      box-shadow: 0 .85rem 1.5rem rgba(54, 91, 91, .26);
+      transform: rotate(-8deg);
+    }
+
+    .eyebrow {
+      margin: 0 0 .35rem;
+      color: var(--green-dark);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 58rem;
+      margin: 0 auto;
+      color: #183f3c;
+      font-family: Georgia, "Times New Roman", "Songti SC", serif;
+      font-size: clamp(2.2rem, 6vw, 4.4rem);
+      line-height: 1.05;
+      text-wrap: balance;
+      text-shadow: 0 2px 0 rgba(255,255,255,.45);
+    }
+
+    .subtitle {
+      max-width: 44rem;
+      margin: 1rem auto 0;
+      color: #365e5d;
+      font-size: clamp(1rem, 2vw, 1.18rem);
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 1.15rem;
+      padding: .48rem .9rem;
+      color: #31504b;
+      background: rgba(255,255,255,.62);
+      border: 1px solid rgba(255,255,255,.78);
+      border-radius: 999px;
+      font-size: .88rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+    }
+
+    .shell {
+      position: relative;
+      z-index: 2;
+      width: min(76rem, calc(100% - 2rem));
+      margin: -2rem auto 4rem;
+    }
+
+    .language-nav {
+      display: flex;
+      justify-content: center;
+      gap: .65rem;
+      margin-bottom: 1rem;
+    }
+
+    .language-nav a {
+      padding: .65rem 1rem;
+      color: white;
+      background: var(--green);
+      border: 2px solid rgba(255,255,255,.72);
+      border-radius: 999px;
+      box-shadow: 0 5px 14px rgba(31, 74, 65, .2);
+      font-size: .9rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .language-nav a:hover { background: var(--green-dark); }
+
+    .policy-card {
+      padding: clamp(1.35rem, 4vw, 3.75rem);
+      background:
+        linear-gradient(rgba(255,253,243,.96), rgba(255,253,243,.96)),
+        repeating-linear-gradient(0deg, transparent 0 2rem, rgba(87,113,95,.05) 2rem calc(2rem + 1px));
+      border: 1px solid var(--paper-edge);
+      border-radius: 1.8rem;
+      box-shadow: var(--shadow);
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0 0 2.5rem;
+    }
+
+    .summary-item {
+      min-height: 8.5rem;
+      padding: 1.2rem;
+      background: #f3f8e9;
+      border: 1px solid #d9e6cf;
+      border-radius: 1rem;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: .35rem;
+      color: var(--green-dark);
+      font-family: Georgia, "Times New Roman", "Songti SC", serif;
+      font-size: 1.08rem;
+    }
+
+    .summary-item p { margin: 0; color: var(--muted); font-size: .94rem; }
+
+    .language-section { scroll-margin-top: 1rem; }
+
+    .language-section + .language-section {
+      margin-top: 4rem;
+      padding-top: 3rem;
+      border-top: 2px dashed #d8dfcd;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      color: var(--green-dark);
+      font-family: Georgia, "Times New Roman", "Songti SC", serif;
+      font-size: clamp(1.75rem, 4vw, 2.55rem);
+      line-height: 1.2;
+    }
+
+    h3 {
+      margin: 2.15rem 0 .65rem;
+      color: #315c50;
+      font-family: Georgia, "Times New Roman", "Songti SC", serif;
+      font-size: 1.28rem;
+      line-height: 1.35;
+    }
+
+    p { margin: .7rem 0; }
+
+    ul { margin: .65rem 0 1rem; padding-left: 1.35rem; }
+    li + li { margin-top: .45rem; }
+    li::marker { color: var(--gold); }
+
+    .notice {
+      margin: 1.25rem 0 1.8rem;
+      padding: 1rem 1.15rem;
+      background: #fff5d8;
+      border-left: .32rem solid var(--gold);
+      border-radius: .35rem .8rem .8rem .35rem;
+    }
+
+    .contact-box {
+      margin-top: 2.4rem;
+      padding: 1.25rem;
+      background: #edf5e9;
+      border: 1px solid #d3e2cb;
+      border-radius: 1rem;
+    }
+
+    .contact-box h3 { margin-top: 0; }
+
+    footer {
+      padding: 0 1rem 3rem;
+      color: #486663;
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 760px) {
+      .hero { padding-top: 3rem; }
+      .summary { grid-template-columns: 1fr; }
+      .summary-item { min-height: auto; }
+      .policy-card { border-radius: 1.2rem; }
+      .language-nav { position: sticky; top: .65rem; z-index: 5; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    @media print {
+      body { background: white; }
+      .hero { padding: 1rem 0 2rem; }
+      .hero::after, .language-nav, .ball { display: none; }
+      .shell { width: 100%; margin: 0; }
+      .policy-card { padding: 0; border: 0; box-shadow: none; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#english">Skip to policy</a>
+
+  <header class="hero">
+    <div class="ball" aria-hidden="true">R</div>
+    <p class="eyebrow">Small Orange · RollerBall</p>
+    <h1>Privacy Policy<br><span lang="zh-CN">隐私政策</span></h1>
+    <p class="subtitle">How RollerBall handles game progress, advertising, purchases, and your privacy choices.</p>
+    <p class="updated">Effective date / 生效日期：August 25, 2026</p>
+  </header>
+
+  <main class="shell">
+    <nav class="language-nav" aria-label="Choose policy language">
+      <a href="#english" lang="en">English</a>
+      <a href="#chinese" lang="zh-CN">中文</a>
+    </nav>
+
+    <article class="policy-card">
+      <div class="summary" aria-label="Privacy summary">
+        <div class="summary-item">
+          <strong>No game account</strong>
+          <p>RollerBall does not require you to create an account or submit your name, email, contacts, or precise location.</p>
+        </div>
+        <div class="summary-item">
+          <strong>Local game data</strong>
+          <p>Progress, settings, lives, ad-reward counts, and purchase entitlement status are stored on your device.</p>
+        </div>
+        <div class="summary-item">
+          <strong>Google services</strong>
+          <p>Advertising and purchases use Google AdMob and Google Play Billing, which process data under Google's policies.</p>
+        </div>
+      </div>
+
+      <section id="english" class="language-section" lang="en">
+        <h2>Privacy Policy</h2>
+        <p>This Privacy Policy explains how Small Orange ("we," "us," or "our"), the developer of <strong>RollerBall</strong> (the "Game"), accesses, uses, stores, and shares information when you use the Game.</p>
+
+        <div class="notice"><strong>Plain-language overview:</strong> RollerBall does not require an account and does not ask you to provide your name, email address, contacts, precise location, photos, camera, or microphone data. The Android version uses Google services for advertising and in-app purchases, and those services may automatically process device, advertising, transaction, and diagnostic information.</div>
+
+        <h3>1. Information handled by the Game</h3>
+        <p>The Game stores gameplay information locally on your device so that it can operate and remember your progress. This may include:</p>
+        <ul>
+          <li>level progress, collected stars, checkpoints, and unlocked content;</li>
+          <li>game settings such as audio and control preferences;</li>
+          <li>life status and daily rewarded-ad usage counts;</li>
+          <li>purchase entitlement and delivery status, including purchase tokens required to complete or restore an in-app purchase.</li>
+        </ul>
+        <p>We do not operate a developer-owned account system or server for this information. Local information remains on your device unless it is processed by a third-party service as described below.</p>
+
+        <h3>2. Advertising</h3>
+        <p>The Android version of RollerBall uses Google AdMob to provide rewarded, interstitial, and banner advertising. Depending on your region, device settings, consent choices, and Google's configuration, Google and its advertising partners may process information such as:</p>
+        <ul>
+          <li>IP address and approximate location inferred from it;</li>
+          <li>advertising identifiers and other device or app identifiers;</li>
+          <li>device model, operating system, language, and network information;</li>
+          <li>ad impressions, clicks, interactions, and related app activity;</li>
+          <li>diagnostic, fraud-prevention, and performance information.</li>
+        </ul>
+        <p>This information may be used to deliver and measure ads, limit repeated ads, prevent fraud and abuse, improve service reliability, and—where permitted by your choices and applicable law—personalize advertising.</p>
+        <p>Where required, RollerBall uses Google's User Messaging Platform to request consent before initializing advertising. When Google determines that privacy choices must remain available, you can reopen them from the Game's settings. You can also manage advertising preferences through your device settings and <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google My Ad Center</a>.</p>
+
+        <h3>3. In-app purchases</h3>
+        <p>RollerBall uses Google Play Billing for optional purchases, such as restoring lives, removing ads, or unlocking game content. Google Play processes the purchase through your Google account. The Game may receive product identifiers, purchase status, entitlement information, and a purchase token needed to deliver, acknowledge, consume, or restore the purchase.</p>
+        <p>We do not receive or store your full payment-card or bank-account details. Payment information is handled by Google under its own terms and privacy policy.</p>
+
+        <h3>4. How information is used</h3>
+        <p>Information described in this policy is used to:</p>
+        <ul>
+          <li>operate the Game, save progress, and remember settings;</li>
+          <li>provide earned rewards and enforce daily reward limits;</li>
+          <li>deliver, measure, and manage advertising;</li>
+          <li>process, restore, and verify in-app purchases;</li>
+          <li>maintain security, detect fraud, diagnose errors, and improve reliability;</li>
+          <li>comply with applicable legal and platform requirements.</li>
+        </ul>
+
+        <h3>5. Sharing and third-party services</h3>
+        <p>We do not sell information that you submit to us, and the Game does not include a developer-owned user database. Information may be processed or shared only as needed with:</p>
+        <ul>
+          <li><strong>Google AdMob and advertising partners</strong>, for advertising, measurement, consent management, security, and fraud prevention;</li>
+          <li><strong>Google Play</strong>, for billing, purchase verification, delivery, and restoration;</li>
+          <li>authorities or other parties where reasonably necessary to comply with law, protect users, or protect the rights and security of the Game and its services.</li>
+        </ul>
+        <p>Please review <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a> and Google's explanation of <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">how it uses information in advertising</a>.</p>
+
+        <h3>6. Data retention and deletion</h3>
+        <p>Locally stored gameplay and purchase-delivery information is generally retained until you clear the Game's app data or uninstall it. Uninstalling may permanently remove local progress that has not been restored through a platform service.</p>
+        <p>Google and its service providers retain information according to their own policies and legal obligations. Because we do not control their systems, requests concerning information held by Google should be made through Google's privacy tools or support channels.</p>
+
+        <h3>7. Security</h3>
+        <p>We use reasonable technical and organizational measures appropriate to the Game's scope. Network communications with Google services are handled through their official SDKs and platform services. No system is completely secure, and we cannot guarantee absolute security.</p>
+
+        <h3>8. Children's privacy</h3>
+        <p>RollerBall does not ask children to create an account or directly submit personal information. Parents or guardians who believe that a child has provided personal information to us may contact us using the channel below. Advertising configuration, store age settings, and consent handling should be interpreted together with the version and region in which the Game is distributed.</p>
+
+        <h3>9. International processing</h3>
+        <p>Google and its service providers may process information in countries other than the country where you live. Their processing is governed by their policies and applicable safeguards.</p>
+
+        <h3>10. Your choices and rights</h3>
+        <p>Depending on your location, you may have rights concerning access, correction, deletion, restriction, objection, or consent withdrawal. You can:</p>
+        <ul>
+          <li>use the in-game privacy options when they are available;</li>
+          <li>change advertising settings on your device or in Google My Ad Center;</li>
+          <li>clear local Game data or uninstall the Game;</li>
+          <li>contact us with a privacy question or request.</li>
+        </ul>
+
+        <h3>11. Changes to this policy</h3>
+        <p>We may update this policy when the Game, its service providers, or legal requirements change. The effective date at the top of this page will be updated when a revised policy is published. Material changes may also be communicated in the Game or on its store listing where appropriate.</p>
+
+        <div class="contact-box">
+          <h3>12. Contact us</h3>
+          <p>Developer: <strong>Small Orange</strong><br>Game: <strong>RollerBall</strong><br>Privacy inquiries: <a href="https://github.com/listeray/rollingball/issues" rel="noopener noreferrer">submit a request through the RollerBall GitHub issue tracker</a>.</p>
+          <p>Please do not include payment-card details or other sensitive personal information in a public issue.</p>
+        </div>
+      </section>
+
+      <section id="chinese" class="language-section" lang="zh-CN">
+        <h2>隐私政策</h2>
+        <p>本隐私政策说明 <strong>RollerBall</strong>（以下简称“本游戏”）开发者 Small Orange（以下简称“我们”）在您使用本游戏时如何访问、使用、保存和共享相关信息。</p>
+
+        <div class="notice"><strong>简要说明：</strong>RollerBall 不要求注册账号，也不会要求您提供姓名、电子邮箱、通讯录、精确位置、照片、相机或麦克风数据。Android 版本使用 Google 提供的广告和应用内购买服务，这些服务可能自动处理设备、广告、交易及诊断信息。</div>
+
+        <h3>一、本游戏处理的信息</h3>
+        <p>为了正常运行并记住您的游戏进度，本游戏会在您的设备本地保存以下信息：</p>
+        <ul>
+          <li>关卡进度、已收集星星、检查点和已解锁内容；</li>
+          <li>音效、音乐和操作等游戏设置；</li>
+          <li>生命状态以及每日激励广告使用次数；</li>
+          <li>购买权益和交付状态，包括完成、恢复、确认或消耗应用内购买所需的购买令牌。</li>
+        </ul>
+        <p>我们没有为这些信息运行开发者自有的账号系统或服务器。除下文说明的第三方服务处理外，本地信息保留在您的设备上。</p>
+
+        <h3>二、广告服务</h3>
+        <p>RollerBall 的 Android 版本使用 Google AdMob 提供激励广告、插屏广告和横幅广告。根据您所在的地区、设备设置、同意选择及 Google 的配置，Google 及其广告合作伙伴可能处理：</p>
+        <ul>
+          <li>IP 地址及据此推断的大致位置；</li>
+          <li>广告标识符以及其他设备或应用标识符；</li>
+          <li>设备型号、操作系统、语言和网络信息；</li>
+          <li>广告展示、点击、互动及相关应用活动；</li>
+          <li>诊断、防欺诈和性能信息。</li>
+        </ul>
+        <p>上述信息可能用于投放和衡量广告、限制广告重复展示、防止欺诈和滥用、提高服务可靠性，并在取得您的选择且适用法律允许时用于广告个性化。</p>
+        <p>在适用地区，RollerBall 会使用 Google User Messaging Platform，在初始化广告前请求您的同意。当 Google 判断需要持续提供隐私选项时，您可以从游戏设置中重新打开这些选项。您也可以通过设备的广告设置或 <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google 我的广告中心</a>管理相关选择。</p>
+
+        <h3>三、应用内购买</h3>
+        <p>RollerBall 使用 Google Play Billing 处理恢复生命、移除广告或解锁游戏内容等可选购买。Google Play 会通过您的 Google 账号完成交易。本游戏可能接收商品标识符、购买状态、权益信息以及用于交付、确认、消耗或恢复购买的购买令牌。</p>
+        <p>我们不会收到或保存您的完整银行卡或银行账户信息。支付信息由 Google 根据其条款和隐私政策进行处理。</p>
+
+        <h3>四、信息使用目的</h3>
+        <p>本政策所述信息用于：</p>
+        <ul>
+          <li>运行本游戏、保存进度和记住设置；</li>
+          <li>发放游戏奖励并执行每日奖励次数限制；</li>
+          <li>投放、衡量和管理广告；</li>
+          <li>处理、恢复和验证应用内购买；</li>
+          <li>维护安全、防止欺诈、诊断错误并提高可靠性；</li>
+          <li>遵守适用法律及平台要求。</li>
+        </ul>
+
+        <h3>五、信息共享及第三方服务</h3>
+        <p>我们不会出售您向我们提交的信息，本游戏也不包含开发者自有的用户数据库。仅在必要情况下，相关信息可能由以下主体处理或共享：</p>
+        <ul>
+          <li><strong>Google AdMob 及广告合作伙伴</strong>：用于广告投放、衡量、同意管理、安全和防欺诈；</li>
+          <li><strong>Google Play</strong>：用于计费、购买验证、交付和恢复；</li>
+          <li>在为遵守法律、保护用户或保护本游戏及相关服务的权利和安全而有合理必要时，向主管机关或其他相关主体提供。</li>
+        </ul>
+        <p>请查阅 <a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener noreferrer">Google 隐私权政策</a>以及 Google 关于<a href="https://policies.google.com/technologies/ads?hl=zh-CN" rel="noopener noreferrer">广告信息使用方式</a>的说明。</p>
+
+        <h3>六、信息保存与删除</h3>
+        <p>本地保存的游戏数据及购买交付信息通常会保留到您清除本游戏的应用数据或卸载本游戏为止。卸载游戏可能永久删除尚未通过平台服务恢复的本地进度。</p>
+        <p>Google 及其服务提供商会根据其自身政策和法律义务保存信息。由于我们无法控制其系统，如需处理由 Google 保存的信息，请使用 Google 提供的隐私工具或支持渠道。</p>
+
+        <h3>七、信息安全</h3>
+        <p>我们会根据本游戏的范围采取合理的技术和组织措施。与 Google 服务的网络通信通过其官方 SDK 和平台服务处理。但任何系统都无法保证绝对安全。</p>
+
+        <h3>八、儿童隐私</h3>
+        <p>RollerBall 不会要求儿童创建账号或直接提交个人信息。如果父母或监护人认为儿童已向我们提供个人信息，可以通过下方渠道联系我们。游戏的广告配置、商店年龄设置及同意处理，应结合游戏实际发布的版本和地区进行理解。</p>
+
+        <h3>九、跨境处理</h3>
+        <p>Google 及其服务提供商可能会在您居住国以外的国家或地区处理信息。相关处理受其隐私政策及适用保障措施约束。</p>
+
+        <h3>十、您的选择与权利</h3>
+        <p>根据您所在地区的法律，您可能享有访问、更正、删除、限制处理、反对处理或撤回同意等权利。您可以：</p>
+        <ul>
+          <li>在游戏内提供隐私选项时使用该选项；</li>
+          <li>通过设备设置或 Google 我的广告中心调整广告设置；</li>
+          <li>清除本地游戏数据或卸载本游戏；</li>
+          <li>就隐私问题或请求联系我们。</li>
+        </ul>
+
+        <h3>十一、本政策的更新</h3>
+        <p>当本游戏、服务提供商或法律要求发生变化时，我们可能更新本政策。发布修订版本时，页面顶部的生效日期将同步更新。如有重大变更，我们也可能在适当情况下通过游戏或应用商店页面进行说明。</p>
+
+        <div class="contact-box">
+          <h3>十二、联系我们</h3>
+          <p>开发者：<strong>Small Orange</strong><br>游戏名称：<strong>RollerBall</strong><br>隐私咨询：<a href="https://github.com/listeray/rollingball/issues" rel="noopener noreferrer">通过 RollerBall GitHub Issues 提交请求</a>。</p>
+          <p>请勿在公开 Issue 中填写银行卡资料或其他敏感个人信息。</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Small Orange · RollerBall</p>
+  </footer>
+</body>
+</html>
